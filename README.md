@@ -149,7 +149,7 @@ I'm active in the WordPress community across **Core, Core AI, testing, themes, d
 <br />
 <p align="center">
   <a href="https://github.com/DarshitRajyaguru?tab=overview">
-    <img src="https://raw.githubusercontent.com/DarshitRajyaguru/DarshitRajyaguru/main/assets/github-activity.svg?v=c4bcd8a077f8" width="100%" alt="Automatically updated GitHub contributions, commits, pull requests, public repositories, and stars" />
+    <img src="https://raw.githubusercontent.com/DarshitRajyaguru/DarshitRajyaguru/main/assets/github-activity.svg?v=e7a1ccc64e7a" width="100%" alt="Automatically updated GitHub contributions, commits, pull requests, public repositories, and stars" />
   </a>
 </p>
 <p align="center">
